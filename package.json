@@ -1,0 +1,11 @@
+{
+  "name": "openclaw-minimal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal runnable TypeScript skeleton inspired by OpenClaw.",
+  "scripts": {
+    "dev": "node --experimental-transform-types src/index.ts",
+    "test": "node --experimental-transform-types --test"
+  }
+}

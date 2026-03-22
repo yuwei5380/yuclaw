@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OpenClaw Minimal UI</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "IBM Plex Sans", sans-serif;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(circle at top, #f7f1e7, #d6e2ea);
+        color: #17242f;
+      }
+
+      main {
+        width: min(40rem, calc(100% - 2rem));
+        padding: 2rem;
+        border-radius: 1.25rem;
+        background: rgba(255, 255, 255, 0.82);
+        box-shadow: 0 1rem 3rem rgba(23, 36, 47, 0.15);
+      }
+
+      code {
+        font-family: "IBM Plex Mono", monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>OpenClaw Minimal</h1>
+      <p>This placeholder UI mirrors the requested project skeleton while the runnable demo lives in the CLI.</p>
+      <p>Try <code>npm run dev -- gateway</code> or <code>npm run dev -- chat "hello"</code>.</p>
+    </main>
+  </body>
+</html>
+
